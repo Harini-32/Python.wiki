@@ -1,10 +1,11 @@
 ## # 1.	State differences between Python 2 and Python 3 version.
-•	Python 2 value of the global variable will be changed while using it inside for-loop whereas Python 3 value of variables never changes.
-•	Python 2 syntax is comparatively difficult to understand whereas Python 3 syntax is simpler and easily understandable.
-•	Python 2 stores need to define Unicode string value with "u" whereas Python 3 default storing of strings is Unicode.
-•	Python 2 exceptions should be enclosed in notations while Python 3 exceptions should be enclosed in parenthesis.
-•	Python 2 rules of ordering comparison are complex whereas Python 3 rules of ordering comparisons are simplified.
-•	Python 3 offers Range () function to perform iterations whereas, In Python 2, the xrange() is used for iterations.
+
+* Python 2 value of the global variable will be changed while using it inside for-loop whereas Python 3 value of variables never change.
+* Python 2 syntax is comparatively difficult to understand whereas Python 3 syntax is simpler and easily understandable.
+* Python 2 stores need to define Unicode string value with "u" whereas Python 3 default storing of strings is Unicode.
+* Python 2 exceptions should be enclosed in notations while Python 3 exceptions should be enclosed in parenthesis.
+* Python 2 rules of ordering comparison are complex whereas Python 3 rules of ordering comparisons are simplified.
+* Python 3 offers Range () function to perform iterations whereas, In Python 2, the xrange() is used for iterations.
 
 
 output 1
