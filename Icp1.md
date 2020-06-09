@@ -1,6 +1,6 @@
 # Introduction: 
 
-Performed Deletion, Reverse of a String, Arithmetic Operations, String Replacement using python. Also mentioned the difference between python 2 and python 3 versions.
+Performed 'Deletion, Reverse of a String, Arithmetic Operations, and String Replacement using python. Also mentioned the difference between python 2 and python 3 versions.
 
 # Implementation:
 
@@ -31,6 +31,6 @@ Used replace function to replace the string python.
 
 ![image](https://user-images.githubusercontent.com/60243183/84209413-156b9b00-aa84-11ea-9774-24115b32e4f6.png)
 
-# ## Conclusion: 
+# Conclusion: 
 
 Learned and implemented a few basic concepts of python programming language.
