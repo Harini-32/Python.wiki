@@ -1,5 +1,5 @@
 ## Introduction: 
-Performed Deletion, Reverse of a String, Arithmetic Operations, String Replacement using python. Also mentioned difference between python 2 and python 3 versions.
+Performed Deletion, Reverse of a String, Arithmetic Operations, String Replacement using python. Also mentioned the difference between python 2 and python 3 versions.
 
 ## Implementation:
 ## Difference between Python 2 and Python 3 version.
