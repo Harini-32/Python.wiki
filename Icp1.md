@@ -10,12 +10,14 @@
 ## Deletion and Reverse of a String
 Taken input string from the user, used 'sliced' function to perform delete and reverse operations.
 
-[image](https://user-images.githubusercontent.com/60243183/84209170-6fb82c00-aa83-11ea-9a7d-f54d5106bc61.png)
+![image](https://user-images.githubusercontent.com/60243183/84209170-6fb82c00-aa83-11ea-9a7d-f54d5106bc61.png)
 
 ## Arithmetic Operations
 Performed all the arithmetic operations by taking input from the user
+
 ![image](https://user-images.githubusercontent.com/60243183/84209327-e6edc000-aa83-11ea-8971-f5a84a2c7647.png)
 
 ## String Replacement
 Used replace function to replace the string python.
+
 ![image](https://user-images.githubusercontent.com/60243183/84209413-156b9b00-aa84-11ea-9774-24115b32e4f6.png)
