@@ -18,8 +18,9 @@ Taken input from the user. created string_alternative, used function to print al
 
 ## Word Count
 
-created an input text file, performed read operation and count. printed word count text and stored result in a output text file
+created an input text file, performed read, and count operation. stored result in output text file. 
 
 ![image](https://user-images.githubusercontent.com/60243183/84454104-a6c74280-ac27-11ea-99ef-d6b66e30d6b5.png)
+
 
 ![image](https://user-images.githubusercontent.com/60243183/84454118-afb81400-ac27-11ea-94ad-0dbc6eb58140.png)
