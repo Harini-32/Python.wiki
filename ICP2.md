@@ -4,13 +4,13 @@ created basic python programs like 'conversion of weights from lbs to kgs, print
 
 # Implementation:
 
-## conversion of weights from lbs to kgs
+## Conversion of weights from lbs to kgs
 
 Taken range and weights as input from the user, converted lb's to kg's, printed the result.
 
 ![image](https://user-images.githubusercontent.com/60243183/84453624-4f74a280-ac26-11ea-91dd-ac8615ccb722.png)
 
-## printing alternative characters
+## Printing alternative characters
 
 Taken input from the user. created string_alternative function to print alternate characters.
 
