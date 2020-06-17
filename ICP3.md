@@ -30,4 +30,10 @@ Created basic python programs using Employee class, web scrapping, and Numpy
 
 ![image](https://user-images.githubusercontent.com/60243183/84849757-05bff980-b024-11ea-9d1b-af4316e8d50d.png)
 
+# Numpy
+
+* Used NumPy to create a random vector of size 20having only floating the range 1-20.
+* Then reshaped the array to 4by 5
+* Then replaced the max in each row by 0(axis=1)
+
 ![image](https://user-images.githubusercontent.com/60243183/84849784-183a3300-b024-11ea-83b0-a64c96e3f51f.png)
