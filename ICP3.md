@@ -1,6 +1,17 @@
 # Introduction:
-Created a python file using Employee class, 
-![image](https://user-images.githubusercontent.com/60243183/84849589-a661e980-b023-11ea-89e8-a5a0f6c252f6.png)
+
+Created basic python programs using Employee class, web scrapping, and Numpy 
+
+# Implementation:
+
+* Created a class Employee
+* Created a data member to count the number of Employees
+* Created a constructor to initialize name, family, salary, department
+* Created a function to the average salary
+* Created a Fulltime Employee class and it should inherit the properties of Employee class
+* Create the instances of Fulltime Employee class and Employee class and call their member functions.
+
+* ![image](https://user-images.githubusercontent.com/60243183/84849589-a661e980-b023-11ea-89e8-a5a0f6c252f6.png)
 
 ![image](https://user-images.githubusercontent.com/60243183/84849647-cabdc600-b023-11ea-930b-33f1f488b99f.png)
 
