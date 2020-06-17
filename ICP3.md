@@ -4,6 +4,8 @@ Created basic python programs using Employee class, web scrapping, and Numpy
 
 # Implementation:
 
+## Employee Class
+
 * Created a class Employee
 * Created a data member to count the number of Employees
 * Created a constructor to initialize name, family, salary, department
@@ -14,7 +16,7 @@ Created basic python programs using Employee class, web scrapping, and Numpy
 
 ![image](https://user-images.githubusercontent.com/60243183/84849589-a661e980-b023-11ea-89e8-a5a0f6c252f6.png)
 
-# Web Scrapping
+## Web Scrapping
 
 * Considered a web page URL
 * Printed the title of the page
@@ -30,10 +32,14 @@ Created basic python programs using Employee class, web scrapping, and Numpy
 
 ![image](https://user-images.githubusercontent.com/60243183/84849757-05bff980-b024-11ea-9d1b-af4316e8d50d.png)
 
-# Numpy
+## Numpy
 
 * Used NumPy to create a random vector of size 20having only floating the range 1-20.
 * Then reshaped the array to 4by 5
 * Then replaced the max in each row by 0(axis=1)
 
 ![image](https://user-images.githubusercontent.com/60243183/84849784-183a3300-b024-11ea-83b0-a64c96e3f51f.png)
+
+# Conclusion: 
+
+Learned about Object-Oriented Python and NumPy package.
