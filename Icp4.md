@@ -1,10 +1,10 @@
-# Introduction: 
+## Introduction: 
 
 Implemented the Naïve Bayes method, SVM method using the scikit-learn library, and calculated correlation between‘survived’(target column) and the ‘sex’ column for the Titanic use a case in class.
 
-Implementation:
+## Implementation:
 
-## correlation
+## Correlation
 
 Here first we have imported pandas library and then calculated the correlation between the required columns using the .corr() function. The output result shows a positive correlation depicting that both the quantities are dependent on each other and change in the same direction.
 
@@ -32,5 +32,5 @@ This is almost similar to the previous program but the only difference is that w
 
 ![image](https://user-images.githubusercontent.com/60243183/85099752-4195c300-b1cc-11ea-9f3e-e4e29fa2d910.png)
 
-# Conclusion:
+## Conclusion:
 On comparing the accuracy score, the naïve bayes classifier has a much higher score as compared to SVM hence in this scenario NB classifier is a better algorithm for this data set.
