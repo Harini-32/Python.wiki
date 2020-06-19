@@ -24,6 +24,13 @@ Here first we have imported pandas library and then calculated the correlation b
 
 ![image](https://user-images.githubusercontent.com/60243183/85099708-21660400-b1cc-11ea-96a7-0cd2975a92d7.png)
 
+## SVM method using the scikit-learn library
+
+This is almost similar to the previous program but the only difference is that we import SVC instead of GaussianNB packages in the program.
+
 ![image](https://user-images.githubusercontent.com/60243183/85099774-4fe3df00-b1cc-11ea-9b80-c447c7f571b2.png)
 
 ![image](https://user-images.githubusercontent.com/60243183/85099752-4195c300-b1cc-11ea-9f3e-e4e29fa2d910.png)
+
+# Conclusion:
+On comparing the accuracy score, the naïve bayes classifier has a much higher score as compared to SVM hence in this scenario NB classifier is a better algorithm for this data set.
