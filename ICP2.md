@@ -1,6 +1,6 @@
 # Introduction:
 
-created basic python programs like 'conversion of weights from lbs to kgs, printing alternative carecters, and word count.
+created basic python programs like 'conversion of weights from lbs to kgs, printing alternative charecters, and word count.
 
 # Implementation:
 
