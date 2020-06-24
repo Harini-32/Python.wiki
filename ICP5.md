@@ -24,7 +24,7 @@
 * Now we have build a and train linear regression model and split the data set to train and test using the fit and train_test_split functions.
 * Now we made predictions using the predict method on the model.
 * Next we evaluate the model by calculating the R^2 and RMSE(Root mean square error) values.
-* The value of RMSE should be as minimal as possible and the value of R2 should be near to 1.
+* The value of RMSE is 0.013811674843193865 and the value of R2 should is  0.34339626754851127
 
 ![image](https://user-images.githubusercontent.com/60243183/85510714-c2d2c880-b5c5-11ea-9467-29ecc82ce4a5.png)
 
@@ -32,4 +32,4 @@
 
 ![image](https://user-images.githubusercontent.com/60243183/85512728-34137b00-b5c8-11ea-8c94-11b666bab5da.png)
 
-## Conclusion: 
+## Conclusion: Learned about Regression techniques.
