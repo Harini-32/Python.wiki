@@ -35,4 +35,5 @@ Deleted an event
 
 ![image](https://user-images.githubusercontent.com/60243183/85507233-0c201980-b5c0-11ea-9cca-7ab5f497a2a9.png)
 
-## Conclusion: Learned the importance of Angular and elements of Angular (components, string interpolation, property binding, event, and two-way data binding, NgModules, and directives). Implemented knowledge by doing ICP.
+## Conclusion: 
+Learned the importance of Angular and elements of Angular (components, string interpolation, property binding, event, and two-way data binding, NgModules, and directives). Implemented knowledge by doing ICP.
