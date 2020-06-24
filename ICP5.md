@@ -3,7 +3,7 @@ Designed an angular application which can add or delete (todo) events and also d
 
 ## Implementation:
 
-* This application is a combination of both the tasks in a single application.
+* This application is a combination of both the tasks.
 * Created an angular project.
 * Created a component called 'countdown'.
 * Wrote logic in a typescript to run the event list combined with a countdown timer.
@@ -34,3 +34,5 @@ Here three events are added
 Deleted an event
 
 ![image](https://user-images.githubusercontent.com/60243183/85507233-0c201980-b5c0-11ea-9cca-7ab5f497a2a9.png)
+
+## Conclusion: Learned the importance of Angular and elements of Angular (components, string interpolation, property binding, event, and two-way data binding, NgModules, and directives). Implemented knowledge by doing ICP.
