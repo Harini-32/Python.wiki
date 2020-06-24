@@ -1,4 +1,6 @@
-## Introduction: In this ICP there are two tasks 
+## Introduction: 
+
+In this ICP there are two tasks 
 
 1. Delete all the outlier data for the GarageArea field 
 2. Create Multiple Regression for the “wine quality” dataset
