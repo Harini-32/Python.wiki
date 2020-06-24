@@ -17,6 +17,15 @@
 
 ![image](https://user-images.githubusercontent.com/60243183/85510601-98810b00-b5c5-11ea-8cba-0eddd5b4ae2c.png)
 
+### Task 2
+
+* Here we first read the dataset using pandas.
+* Next, we found the top three correlated features on which the target feature depends using the .corr() function.
+* Now we have build a and train linear regression model and split the data set to train and test using the fit and train_test_split functions.
+* Now we made predictions using the predict method on the model.
+* Next we evaluate the model by calculating the R^2 and RMSE(Root mean square error) values.
+* The value of RMSE should be as minimal as possible and the value of R2 should be near to 1.
+
 ![image](https://user-images.githubusercontent.com/60243183/85510714-c2d2c880-b5c5-11ea-9467-29ecc82ce4a5.png)
 
 ![image](https://user-images.githubusercontent.com/60243183/85510745-cf572100-b5c5-11ea-998a-77e9a6a787bb.png)
