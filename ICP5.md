@@ -32,4 +32,6 @@
 
 ![image](https://user-images.githubusercontent.com/60243183/85512728-34137b00-b5c8-11ea-8c94-11b666bab5da.png)
 
-## Conclusion: Learned about Regression techniques.
+## Conclusion:
+
+Learned about Regression techniques.
