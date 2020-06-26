@@ -47,3 +47,7 @@ Now we have applied PCA, this reduces the dimensions from 18 to 3. Next, we have
 We have observed that score has decreased. 
 
 ![image](https://user-images.githubusercontent.com/60243183/85821384-8bd7f080-b746-11ea-8d1e-788a5d74eb4f.png)
+
+## Conclusion:
+
+Learned about clustering techniques, implemented knowledge by doing ICP.
