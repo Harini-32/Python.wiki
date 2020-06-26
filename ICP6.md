@@ -4,7 +4,7 @@ Learned clustering techniques and performed KMeans Clustering and Principal Comp
 
 ## Implementation:
 
-Here first we have imported all the required libraries, loaded the given data set and printed value count of the Tenure column to find number of clusters from the data set. Next, we have counted and displayed null values.
+Here first we have imported all the required libraries, loaded the given data set and printed value count of the Tenure column to find the number of clusters from the data set. Next, we have counted and displayed null values.
 
 ![image](https://user-images.githubusercontent.com/60243183/85821631-0e60b000-b747-11ea-9aba-d549fcd4bc6c.png)
 
@@ -14,13 +14,13 @@ Here first we have imported all the required libraries, loaded the given data se
 
 As we can see MINIMUL_PAYMENTS  and CREDIT_LIMIT columns have null values so we have used .mean() function to replace the null values. Now we have printed the null values again to check whether they have replaced with mean values or not. Next, he split the data into X and Y trains.
 
-![image](https://user-images.githubusercontent.com/60243183/85821132-ee7cbc80-b745-11ea-9873-8e1011c6c99c.png)
+![image](https://user-images.githubusercontent.com/60243183/85821082-d2791b00-b745-11ea-80e4-0971cedcf403.png)
 
 ### Output:
 
-![image](https://user-images.githubusercontent.com/60243183/85821082-d2791b00-b745-11ea-80e4-0971cedcf403.png)
+![image](https://user-images.githubusercontent.com/60243183/85821132-ee7cbc80-b745-11ea-9873-8e1011c6c99c.png)
 
-Here we have used Elbow method to calculate optimum number of clusters with KMeans algorithm. 
+Here we have used the Elbow method to calculate the optimum number of clusters with the KMeans algorithm. 
 
 ![image](https://user-images.githubusercontent.com/60243183/85821237-2b48b380-b746-11ea-8f1a-a74175e80ff5.png)
 
