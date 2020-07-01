@@ -54,4 +54,6 @@ In this ICP we have learned the basics of NLP techniques like unigram, bigram, t
 
 ![image](https://user-images.githubusercontent.com/60243183/86273073-a7efed80-bb9d-11ea-9c6d-e8f4d54900d3.png)
 
-## Conclusion: Learned and implemented knowledge on  NLP techniques like unigram, bigram, trigram, tokenization, pos tagging, lemmatization, normalization, entity extraction, language model.
+## Conclusion: 
+
+Learned and implemented knowledge on  NLP techniques like unigram, bigram, trigram, tokenization, pos tagging, lemmatization, normalization, entity extraction, language model.
