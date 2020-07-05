@@ -56,6 +56,17 @@ Evaluated the model by applying summary() and evaluate()
 
 ### Task 3
 
+For this task first we Created a classifier for StandardScaler() to normalize the data
+
+Created a Sequential model by creating a classifier for sequential()
+
+Added the hidden and output layers to classifier
+
+Compiled the classifier to define the loss function, the optimizer and the metrics.
+
+Then we fit the data into model using the classifier
+
+Evaluated the model by applying summary() and evaluate()
 
 ![image](https://user-images.githubusercontent.com/60243183/86523700-8315a780-be35-11ea-8eed-5d3db4331e66.png)
 
