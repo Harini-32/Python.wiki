@@ -20,3 +20,14 @@ Learned basics of  Deep Learning Programming performed Programming with Keras an
 
 ### Output:
 
+![image](https://user-images.githubusercontent.com/60243183/86523693-5d889e00-be35-11ea-86e7-b865e9f21ee8.png)
+
+### Task 3
+
+![image](https://user-images.githubusercontent.com/60243183/86523700-8315a780-be35-11ea-8eed-5d3db4331e66.png)
+
+### Output: 
+
+![image](https://user-images.githubusercontent.com/60243183/86523710-adfffb80-be35-11ea-90de-6167a4cc9085.png)
+
+## Conclusion:
