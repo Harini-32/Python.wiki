@@ -30,6 +30,8 @@ Learned basics of  Deep Learning Programming performed Programming with Keras an
 
 ### Task 2
 
+### Change the data source to Breast Cancer dataset available in the source folder and make required changes
+
 * For this task first we loaded the dateset using pandas
 
 * Then we slice the data into x and y
@@ -55,6 +57,8 @@ Learned basics of  Deep Learning Programming performed Programming with Keras an
 ![image](https://user-images.githubusercontent.com/60243183/86523693-5d889e00-be35-11ea-86e7-b865e9f21ee8.png)
 
 ### Task 3
+
+### Normalize the data before feeding the data to the model and check how the normalization change your accuracy (code given below).fromsklearn.preprocessing importStandardScalersc =StandardScaler()
 
 * For this task first we Created a classifier for StandardScaler() to normalize the data
 
