@@ -52,6 +52,6 @@ We have observed that when the loss increases accuracy decreases and vice versa.
 
 We have observed that Loss increased from 0.08 to 0.18 and accuracy decreased from 0.97 to 0.94.
 
-##Conclusion:
+## Conclusion:
 
 From the above tasks we have observed that we achieve more accuracy with scaling than without scaling. 
